@@ -1,3 +1,4 @@
+
 /* =========================================================
    JARVIS WEBSITE
    INTERACTION ENGINE — V3
@@ -56,19 +57,21 @@ document.addEventListener("DOMContentLoaded", () => {
     /* =====================================================
        JARVIS INSTALLER
        LOCAL WEBSITE DOWNLOAD
-       
-       Website structure:
-       
+
+       Actual GitHub structure:
+
        JARVIS_Website/
        ├── index.html
        ├── style.css
        ├── script.js
-       └── downloads/
-           └── JARVIS_Setup.exe
+       ├── JARVIS_Setup.exe
+       ├── README.md
+       └── LICENSE
+
     ====================================================== */
 
     const JARVIS_DOWNLOAD_URL =
-        "./downloads/JARVIS_Setup.exe";
+        "./JARVIS_Setup.exe";
 
 
     /* =====================================================
